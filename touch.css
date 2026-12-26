@@ -1,0 +1,51 @@
+#bar{gap:.32vw;bottom:2%}
+#bar button{position:relative;width:min(5.65vw,11vh);height:min(5.65vw,11vh);padding:0;line-height:1;border-radius:1.6vh;opacity:var(--alpha)}
+#bar button.on{border-color:#ffe686;background:#b87124;box-shadow:0 0 1.6vh gold}
+#bar em{position:absolute;bottom:0;right:4%;font:bold 3vh Arial;color:white;text-shadow:1px 1px 2px #000}
+#bar b{width:min(4.4vw,8vh);height:min(4.4vw,8vh)}
+#hud #up{width:calc(19vh * var(--size));height:calc(19vh * var(--size));font: bold 10vh Arial;border-radius:50%;background:#07545b99;opacity:var(--alpha)}
+#stick{width:min(16vw,32vh);height:min(16vw,32vh);left:2%;opacity:var(--alpha)}
+#meters{position:absolute;bottom:14%;width:57%;left:21.5%;display:flex;justify-content:space-between;pointer-events:none;text-shadow:0 0 3px #271814}
+#life{color:#ff4b48;font-size:4vh;-webkit-text-stroke:.15vh #581b16}#food{font-size:min(2.4vw,3.8vh)}
+#progress{position:absolute;top:0;left:0;height:1.6vh;background:#ffb92c;pointer-events:none}
+#note,#status{font-size:3.35vh}#note{top:18%}
+#map{position:static;width:56vh;height:56vh;background:#03232b;image-rendering:pixelated}
+progress{width:80%;height:6vh;accent-color:orange}.recipes{display:grid;grid-template-columns:repeat(3,1fr);gap:2vh;margin-top:3vh}
+button:disabled{opacity:.6}button{overflow-wrap:anywhere}button.on{color:#ebba48}
+#ui .on{color:#133}
+#hud #up{right:2%!important}
+#hud #duck{left:4%;right:auto!important}
+@media(max-aspect-ratio: 3/2){#hud #up{width:14vw;height:14vw}#life{font-size:2.8vw}#stick{bottom:8%}#hud #lamp{right:13%!important}}
+#hud.left #up,#hud.left #guard,#hud.left #down{right:auto!important;left:3%}
+#hud.left #stick{left:auto;right:2%}#hud.left #duck{left:auto;right:3%!important}
+#ui.loading{background-position:center;background-size:cover;align-items:end;padding-bottom:3vh}
+.loading section{width:72vw;padding:1.5vh 4vh;background:#062e39df}
+.loading header{justify-content:center;margin:0;font-size:4vh}
+.loading header button,.loading small{display:none}
+.loading p{font-size:3.4vh;margin:.5vh}
+#hud #camera{font-size:5.5vh;right:2%!important}
+#hud #camera.on{background:#efa523}
+#hud #bar button{background:#014b50dd;border-color:#edb554;border-width:.44vh}
+#hud #bar button.on{box-shadow:0 0 2vh #ffcf57;border-color:#ffef8e}
+.mix{font-size:3.65vh;margin:1vh auto 2vh;padding:1vh;accent-color:gold}
+.mix input{vertical-align:middle;width:25vw}
+#ui:not(.loading){background-image:linear-gradient(#00303891,#021e23c9),url(art2.webp);background-size:cover}
+#ui:not(.loading) section{background:linear-gradient(132deg,#00484aef,#032d34f5)}
+#hud #camera{display:grid;place-content:center;font-size:4vh}
+#hud #status{background:#003743c9;border:.28vh solid #f7c767}
+.mix{display:flex;align-items:center;justify-content:center;gap:2vh;flex-wrap:wrap}
+.mix label{font-size:3.7vh;display:flex;align-items:center;gap:.6vh}
+.mix input{width:16vw;margin:0;padding:0;box-shadow:none}
+.mix output{font-size:3.1vh;width:9vh;color:#ffd378;direction:ltr}
+
+#hud #sprint{left:4%;right:auto!important}
+#hud.left #sprint{left:auto;right:3%!important}
+#hud #sprint.on{background:#efa523}
+
+/* Permanent map and compact server controls */
+#hud #minimap{position:absolute;left:2%;top:2%;width:23vh;height:23vh;min-width:0;min-height:0;padding:0;border:.45vh solid #efbb58;border-radius:2vh;overflow:hidden;background:#0b2836;box-shadow:0 .6vh 1.5vh #0007;z-index:2}
+#hud #miniCanvas{position:static;width:100%;height:100%;display:block;image-rendering:pixelated}
+#hud #minimap span{position:absolute;left:4%;top:3%;font:bold 2.8vh Arial;color:white;text-shadow:1px 1px 3px #000}
+#hud #status{left:calc(2% + 24vh);top:2%;min-height:0;min-width:0;font-size:3vh;padding:.75vh 1.5vh;max-width:49vw}
+#hud.left #sprint{top:29%;bottom:auto!important}
+.server-actions{display:grid;grid-template-columns:repeat(2,1fr);gap:2vh;margin:2vh 0}.server-form{display:grid;grid-template-columns:repeat(2,1fr);gap:2vh;text-align:start}.server-form label{display:flex;flex-direction:column;gap:1vh;font-size:3.2vh}.server-form input,.server-form select{width:100%;max-width:none;font-size:3.6vh}.server-record{display:grid;grid-template-columns:2fr 2fr 1fr 1fr;gap:1vh;align-items:center;margin:2vh 0;background:#ffffff0b;padding:1vh;border-radius:1vh}.server-record small{margin:0}.server-status{color:#ffdc81;font-size:3.1vh}.danger{background:#742b35;color:#fff4ea}
