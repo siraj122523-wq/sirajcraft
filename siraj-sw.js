@@ -1,0 +1,4 @@
+const key='siraj-web-82-v1',assets=["play.html", "lamp.svg", "siraj.webmanifest", "iphone.html", "render.js", "catalog.js", "expansion.css", "online.js", "art0.webp", "art5.webp", "art1.webp", "expansion.js", "sea.js", "items.js", "home.png", "update-loader.js", "art2.webp", "adventure.js", "ambience.js", "ui.js", "game.js", "art4.webp", "touch.css", "three.min.js", "18.mp3", "0.mp3", "9.mp3", "11.mp3", "16.mp3", "1.mp3", "5.mp3", "12.mp3", "19.mp3", "3.mp3", "10.mp3", "8.mp3", "2.mp3", "14.mp3", "20.mp3", "13.mp3", "6.mp3", "17.mp3", "4.mp3", "15.mp3", "7.mp3"];
+self.addEventListener('install',e=>e.waitUntil(caches.open(key).then(c=>c.addAll(assets))));
+self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin||!assets.some(a=>new URL(a,location.href).pathname===u.pathname))return;
+e.respondWith(fetch(e.request).catch(()=>caches.open(key).then(c=>c.match(e.request,{ignoreSearch:true}))))});

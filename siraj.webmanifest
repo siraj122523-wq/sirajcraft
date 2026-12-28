@@ -1,0 +1,1 @@
+{"name": "سراج كرافت", "short_name": "سراج كرافت", "start_url": "./play.html?installed=82", "scope": "./", "display": "standalone", "orientation": "landscape", "background_color": "#05212c", "theme_color": "#05212c", "icons": [{"src": "lamp.svg", "sizes": "any", "type": "image/svg+xml"}]}
